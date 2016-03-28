@@ -1,0 +1,1 @@
+SOLUTION: php artisan key:generate

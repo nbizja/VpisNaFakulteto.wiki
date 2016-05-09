@@ -5,9 +5,9 @@ Primer za študijski program Računalništvo in informatika UN:
 
 1. vpisni pogoj:
 
- --> Splošna matura
+ * Splošna matura
 V bazi:
-DB::table('vpisni_pogoj')->insert([
+        DB::table('vpisni_pogoj')->insert([
             'id_programa' => '838',
             'vnos_veljaven' => '1',
             'splosna_matura' => '1',
@@ -18,7 +18,7 @@ DB::table('vpisni_pogoj')->insert([
 
 2. vpisni pogoj:
 
- --> Poklicna matura + fizika na maturi
+ * Poklicna matura + fizika na maturi
 V bazi:
         DB::table('vpisni_pogoj')->insert([
             'id_programa' => '838',
@@ -31,16 +31,17 @@ V bazi:
 
 3. vpisni pogoj:
 
- --> Poklicna matura + matematika na maturi
+ * Poklicna matura + matematika na maturi
 
 4. vpisni pogoj:
 
- --> Poklicna matura + računalništvo na maturi
+ * Poklicna matura + računalništvo na maturi
 
 En kandidat, ki se vpisuje na RI-UN, izbira med temi pogoji.
 
 Največje število kriterijev posameznega pogoja je 3, primer:
 Dramska igra (AGRFT) ima
+
 1) splošna matura + preizkus sposobnosti
 
 2) poklicna matura + preizkus sposobnosti + umetnostna zgodovina na maturi
@@ -53,7 +54,8 @@ Vsak vpisni pogoj ima vsaj en Kriterij (entiteta).
 Primer: 
 
 1.vpisni pogoj pri RI-UN ima 2 vrstici v tabeli Kriterij:
- DB::table('kriterij')->insert([
+
+        DB::table('kriterij')->insert([
             'id_pogoja' => '1',
             'vnos_veljaven' => '1',
             'ocene_34_letnika' => '1',
@@ -71,7 +73,7 @@ Zgornja dva izseka povesta, da se za kandidata, ki se je vpisal s splošno matur
 2.vpisni pogoj (poklicna matura + fizika) pa ima 3 kriterije (maturitetni uspeh, ocene 3. in 4.letnika in pa ocena iz fizike na poklicni maturi). Naslednji trije ukazi enostavno ignorirajo stolpce, ki jih ne potrebujejo.
 
 
- DB::table('kriterij')->insert([
+        DB::table('kriterij')->insert([
             'id_pogoja' => '2',
             'vnos_veljaven' => '1',
             'ocene_34_letnika' => '1',

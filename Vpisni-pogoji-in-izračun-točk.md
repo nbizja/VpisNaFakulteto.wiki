@@ -7,6 +7,7 @@ Primer za študijski program Računalništvo in informatika UN:
 
  * Splošna matura
 V bazi:
+
         DB::table('vpisni_pogoj')->insert([
             'id_programa' => '838',
             'vnos_veljaven' => '1',
@@ -20,6 +21,7 @@ V bazi:
 
  * Poklicna matura + fizika na maturi
 V bazi:
+
         DB::table('vpisni_pogoj')->insert([
             'id_programa' => '838',
             'vnos_veljaven' => '1',

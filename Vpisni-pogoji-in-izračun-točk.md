@@ -17,6 +17,7 @@ V bazi:
         ]);
 
 //id_elementa je prazen!
+
 //838 je id programa Računalništvo in informatika UN
 
 2. vpisni pogoj:

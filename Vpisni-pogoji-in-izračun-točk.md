@@ -20,7 +20,7 @@ V bazi:
 
 //838 je id programa Računalništvo in informatika UN
 
-* 2. vpisni pogoj:
+* 2.vpisni pogoj:
 
   Poklicna matura + fizika na maturi
 

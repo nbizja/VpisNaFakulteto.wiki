@@ -1,4 +1,4 @@
-VPISNI POGOJI:
+## # VPISNI POGOJI:
 
 Vsak študijski program ima vsaj en vpisni pogoj. Vpisni pogoj so med seboj v ALI relaciji.
 Primer za študijski program Računalništvo in informatika UN:
@@ -55,7 +55,8 @@ Dramska igra (AGRFT) ima
 
 V ta namen ima entiteta Vpisni pogoj še eno polje; id_elementa2. Ta je seveda lahko prazen.
 
-DELEŽ POSAMEZNIH ELEMENTOV:
+
+## DELEŽ POSAMEZNIH ELEMENTOV:
 
 Vsak vpisni pogoj ima vsaj en Kriterij (entiteta). 
 Primer: 

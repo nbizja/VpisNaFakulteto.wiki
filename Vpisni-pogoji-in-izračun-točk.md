@@ -41,6 +41,7 @@ Dramska igra (AGRFT) ima
 V ta namen ima entiteta Vpisni pogoj še eno polje; id_elementa2. Ta je seveda lahko prazen.
 
 DELEŽ POSAMEZNIH ELEMENTOV:
+
 Vsak vpisni pogoj ima vsaj en Kriterij (entiteta). 
 Primer: 
 1.vpisni pogoj pri RI-UN ima 2 vrstici v tabeli Kriterij:

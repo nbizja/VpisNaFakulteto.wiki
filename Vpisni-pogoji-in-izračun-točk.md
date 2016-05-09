@@ -3,7 +3,7 @@ VPISNI POGOJI:
 Vsak študijski program ima vsaj en vpisni pogoj. Vpisni pogoj so med seboj v ALI relaciji.
 Primer za študijski program Računalništvo in informatika UN:
 
-* 1. vpisni pogoj:
+* 1.vpisni pogoj:
 
   Splošna matura
 

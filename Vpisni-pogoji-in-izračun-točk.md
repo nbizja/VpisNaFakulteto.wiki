@@ -3,9 +3,9 @@ VPISNI POGOJI:
 Vsak študijski program ima vsaj en vpisni pogoj. Vpisni pogoj so med seboj v ALI relaciji.
 Primer za študijski program Računalništvo in informatika UN:
 
-1. vpisni pogoj:
+* 1. vpisni pogoj:
 
- * Splošna matura
+  Splošna matura
 
 V bazi:
 
@@ -20,9 +20,9 @@ V bazi:
 
 //838 je id programa Računalništvo in informatika UN
 
-2. vpisni pogoj:
+* 2. vpisni pogoj:
 
- * Poklicna matura + fizika na maturi
+  Poklicna matura + fizika na maturi
 
 V bazi:
 
@@ -36,13 +36,13 @@ V bazi:
 
 //id_elementa predstavlja id fizike na poklicni maturi
 
-3. vpisni pogoj:
+* 3. vpisni pogoj:
 
- * Poklicna matura + matematika na maturi
+  Poklicna matura + matematika na maturi
 
-4. vpisni pogoj:
+* 4. vpisni pogoj:
 
- * Poklicna matura + računalništvo na maturi
+  Poklicna matura + računalništvo na maturi
 
 En kandidat, ki se vpisuje na RI-UN, izbira med temi pogoji.
 

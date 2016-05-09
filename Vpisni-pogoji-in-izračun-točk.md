@@ -14,6 +14,7 @@ V bazi:
             'splosna_matura' => '1',
             'poklicna_matura' => '0',
         ]);
+
 //id_elementa je prazen!
 //838 je id programa Računalništvo in informatika UN
 
@@ -29,6 +30,7 @@ V bazi:
             'poklicna_matura' => '1',
             'id_elementa' => 'L411'
         ]);
+
 //id_elementa predstavlja id fizike na poklicni maturi
 
 3. vpisni pogoj:

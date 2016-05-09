@@ -6,6 +6,7 @@ Primer za študijski program Računalništvo in informatika UN:
 1. vpisni pogoj:
 
  * Splošna matura
+
 V bazi:
 
         DB::table('vpisni_pogoj')->insert([
@@ -21,6 +22,7 @@ V bazi:
 2. vpisni pogoj:
 
  * Poklicna matura + fizika na maturi
+
 V bazi:
 
         DB::table('vpisni_pogoj')->insert([

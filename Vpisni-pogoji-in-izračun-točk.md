@@ -36,11 +36,11 @@ V bazi:
 
 //id_elementa predstavlja id fizike na poklicni maturi
 
-* 3. vpisni pogoj:
+* 3.vpisni pogoj:
 
   Poklicna matura + matematika na maturi
 
-* 4. vpisni pogoj:
+* 4.vpisni pogoj:
 
   Poklicna matura + računalništvo na maturi
 

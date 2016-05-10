@@ -55,6 +55,33 @@ Dramska igra (AGRFT) ima
 
 V ta namen ima entiteta Vpisni pogoj še eno polje; id_elementa2. Ta je seveda lahko prazen.
 
+Posebnost je še program Gozdarstvo in obnovljivi viri, kjer vpisni pogoji zgledajo takole:
+
+        DB::table('vpisni_pogoj')->insert([
+            'id_programa' => '776',
+            'vnos_veljaven' => '1',
+            'splosna_matura' => '1',
+            'poklicna_matura' => '0',
+        ]);
+
+        DB::table('vpisni_pogoj')->insert([
+            'id_programa' => '776',
+            'vnos_veljaven' => '1',
+            'splosna_matura' => '0',
+            'poklicna_matura' => '0',
+            'id_poklica' => '51001',
+            'id_elementa' => 'L421'    
+        ]);
+
+Pogoja sta namreč:
+
+1) splošna matura
+
+2) poklic gozdarski tehnik (torej poklicna maturi na točno tem programu) + predmet biologija na maturi
+
+Tukaj je torej id_poklica alternativa splošni / poklicni maturi ! Gre za točno določeno poklicno maturo.
+Kriterij, ki se nanaša na ta pogoj, to vidi kot poklicno maturo.
+
 
 ## DELEŽ POSAMEZNIH ELEMENTOV:
 
